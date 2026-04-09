@@ -1,0 +1,5 @@
+{
+  "name": "WorkTrack Pro",
+  "description": "A professional daily work tracking application with CRUD operations, progress dashboard, and CSV export capabilities.",
+  "requestFramePermissions": []
+}
