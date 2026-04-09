@@ -1,6 +1,6 @@
 import { WorkEntry } from "../types";
 
-const API_URL = "/api";
+const API_URL = "https://worktracker-3d5t.onrender.com/api";
 
 export const api = {
   async getWorkEntries(): Promise<WorkEntry[]> {
